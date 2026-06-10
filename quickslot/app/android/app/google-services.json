@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "602265789438",
+    "project_id": "sandeeptest-440f9",
+    "storage_bucket": "sandeeptest-440f9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:602265789438:android:e5eb3f692b31a9260956af",
+        "android_client_info": {
+          "package_name": "com.example.sandeep_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-iEttPv27VHtl9xRx-_2wNF6lbunNmsg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
